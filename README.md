@@ -1,0 +1,2 @@
+# GA-Based-Clinical-Feature-Selection-for-5-Year-Mortality-Prediction-in-Colorectal-Cancer-SEER-
+A Genetic Algorithm (GA)-based feature selection framework for 5-year mortality prediction in colorectal cancer using SEER clinical data. This research focuses on identifying optimal clinical features to improve machine learning prediction performance, reduce feature dimensionality, and enhance model interpretability.
